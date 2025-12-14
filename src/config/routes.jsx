@@ -1,0 +1,15 @@
+import App from '../App'
+import { Route, Routes } from 'react-router'
+import ChatPage from '../pages/ChatPage';
+
+
+const AppRoutes = () => {
+    return (
+        <Routes>
+            <Route path='/' element={<App />} />
+            <Route path='/chat' element={<ChatPage />} />
+        </Routes>
+    )
+}
+
+export default AppRoutes;
